@@ -77,11 +77,7 @@ contract MultiSigWalletOptimized {
         uint256 transactionId = transactions.length;
         transactions.push(
             Transaction({
-                destination: destination,
-                value: value,
-                executionTimestamp: 0,
-                confirmationCount: 0,
-                executed: false
+                destination: destination, value: value, executionTimestamp: 0, confirmationCount: 0, executed: false
             })
         );
 
